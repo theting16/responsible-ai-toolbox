@@ -20,6 +20,86 @@ updates:
     open-pull-requests-limit: 5
     cooldown:
       default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/core-ui"
+    schedule:
+      interval: "weekly"
+    groups:
+      core-ui-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/counterfactuals"
+    schedule:
+      interval: "weekly"
+    groups:
+      counterfactuals-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/dataset-explorer"
+    schedule:
+      interval: "weekly"
+    groups:
+      dataset-explorer-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/error-analysis"
+    schedule:
+      interval: "weekly"
+    groups:
+      error-analysis-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/fairness"
+    schedule:
+      interval: "weekly"
+    groups:
+      fairness-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/interpret"
+    schedule:
+      interval: "weekly"
+    groups:
+      interpret-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/mlchartlib"
+    schedule:
+      interval: "weekly"
+    groups:
+      mlchartlib-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/model-assessment"
+    schedule:
+      interval: "weekly"
+    groups:
+      model-assessment-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
   - package-ecosystem: "pip"
     directory: "/erroranalysis"
     schedule:
