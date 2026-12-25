@@ -1,0 +1,35 @@
+{
+  "globals": {
+    "JQuery": "readonly"
+  },
+  "extends": ["plugin:cypress/recommended", "../../.eslintrc"],
+  "ignorePatterns": ["!**/*"],
+  "overrides": [
+    {
+      "files": ["cypress.config.js"],
+      "rules": {
+        "@typescript-eslint/unbound-method": "off",
+        "filenames/match-regex": "off"
+      }
+    },
+    {
+      "files": ["*.ts", "*.tsx", "*.js", "*.jsx"],
+      "rules": {}
+    },
+    {
+      "files": ["charts.ts"],
+      "rules": {
+        "cypress/no-unnecessary-waiting": "off"
+      }
+    },
+    {
+      "files": [
+        "src/lib/describer/modelAssessment/Constants.ts",
+        "src/lib/describer/modelAssessment/IModelAssessmentData.ts"
+      ],
+      "rules": {
+        "@typescript-eslint/no-duplicate-enum-values": "off"
+      }
+    }
+  ]
+}

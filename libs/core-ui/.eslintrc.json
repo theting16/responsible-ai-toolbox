@@ -1,0 +1,28 @@
+{
+  "extends": ["../../.eslintrc"],
+  "ignorePatterns": ["!**/*", "Null.tsx"],
+  "overrides": [
+    {
+      "files": ["*.ts", "*.tsx", "*.js", "*.jsx"],
+      "rules": {}
+    },
+    {
+      "files": ["JointDataset.ts"],
+      "rules": {
+        "max-lines": "warn"
+      }
+    },
+    {
+      "files": ["DatasetCohort.ts"],
+      "rules": {
+        "max-lines": "warn"
+      }
+    },
+    {
+      "files": ["**/getBubbleChartOptions.ts"],
+      "rules": {
+        "dot-notation": "off"
+      }
+    }
+  ]
+}

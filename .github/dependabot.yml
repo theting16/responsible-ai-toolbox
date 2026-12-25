@@ -1,0 +1,201 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      npm-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/causality"
+    schedule:
+      interval: "weekly"
+    groups:
+      causality-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/core-ui"
+    schedule:
+      interval: "weekly"
+    groups:
+      core-ui-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/counterfactuals"
+    schedule:
+      interval: "weekly"
+    groups:
+      counterfactuals-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/dataset-explorer"
+    schedule:
+      interval: "weekly"
+    groups:
+      dataset-explorer-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/error-analysis"
+    schedule:
+      interval: "weekly"
+    groups:
+      error-analysis-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/fairness"
+    schedule:
+      interval: "weekly"
+    groups:
+      fairness-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/interpret"
+    schedule:
+      interval: "weekly"
+    groups:
+      interpret-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/mlchartlib"
+    schedule:
+      interval: "weekly"
+    groups:
+      mlchartlib-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "npm"
+    directory: "/libs/model-assessment"
+    schedule:
+      interval: "weekly"
+    groups:
+      model-assessment-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/erroranalysis"
+    schedule:
+      interval: "weekly"
+    groups:
+      erroranalysis-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/nlp_feature_extractors"
+    schedule:
+      interval: "weekly"
+    groups:
+      nlp-feature-extractors-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/rai_core_flask"
+    schedule:
+      interval: "weekly"
+    groups:
+      rai-core-flask-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/rai_test_utils"
+    schedule:
+      interval: "weekly"
+    groups:
+      rai-test-utils-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/raiutils"
+    schedule:
+      interval: "weekly"
+    groups:
+      raiutils-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/raiwidgets"
+    schedule:
+      interval: "weekly"
+    groups:
+      raiwidgets-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/responsibleai"
+    schedule:
+      interval: "weekly"
+    groups:
+      responsibleai-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/responsibleai_text"
+    schedule:
+      interval: "weekly"
+    groups:
+      responsibleai-text-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "pip"
+    directory: "/responsibleai_vision"
+    schedule:
+      interval: "weekly"
+    groups:
+      responsibleai-vision-dependencies:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    groups:
+      github-actions:
+        patterns: ["*"]
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
